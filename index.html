@@ -42,6 +42,22 @@ button.primary{background:var(--teal);color:#fff}
 button.secondary{background:#fff;border-color:var(--hairline);color:var(--ink)}
 button:disabled{opacity:.45;cursor:default}
 .decision-result{margin-top:12px;font-weight:600;font-size:14px}
+.org{display:flex;flex-direction:column;align-items:center;gap:0}
+.org-node{border:1px solid var(--hairline);border-radius:12px;padding:10px 16px;text-align:center;background:#fff}
+.org-node b{display:block}
+.org-node span{font-size:12px;color:var(--ink2)}
+.org-node.owner{border-color:var(--teal);border-width:2px}
+.org-connector{width:1px;height:16px;background:var(--hairline)}
+.org-teams{display:grid;grid-template-columns:1fr;gap:12px;width:100%;margin-top:4px}
+@media(min-width:640px){.org-teams{grid-template-columns:repeat(3,1fr)}}
+.org-team{border:1px solid var(--hairline);border-radius:12px;padding:12px}
+.org-team-name{font-weight:600;text-align:center;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--hairline)}
+.org-role{border:1px solid var(--hairline);border-radius:8px;padding:8px 10px;margin-bottom:6px;font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:6px}
+.org-role .tag{font-size:11px;border-radius:999px;padding:1px 8px;white-space:nowrap}
+.tag.live{background:var(--teal);color:#fff}
+.tag.planned{background:#f1f3f5;color:var(--ink2);border:1px solid var(--hairline)}
+.tag.you{background:#eef2ff;color:#3730a3;border:1px solid #c7d2fe}
+.org-role .role-kpi{display:block;font-size:11px;color:var(--ink2)}
 .product{border:1px solid var(--hairline);border-radius:12px;padding:16px;margin-bottom:12px}
 .product-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap}
 .product-name{font-weight:600}
@@ -101,8 +117,36 @@ footer{color:var(--ink2);font-size:13px;border-top:1px solid var(--hairline);pad
   <p class="caption" id="research-source"></p>
 </section>
 
+<section class="group" id="org">
+  <h2>الهيكل التنظيمي الكامل</h2>
+  <div class="org">
+    <div class="org-node owner"><b>عبد الرحمن</b><span>صاحب الشركة والمدير العام، القرارات النهائية ليك</span> <span class="tag you">انت</span></div>
+    <div class="org-connector"></div>
+    <div class="org-node"><b>منسق العمليات</b><span>مدير الفريق، بيراجع الشغل وبيرفع القرارات ليك (ذكاء اصطناعي)</span> <span class="tag planned">مخطط ليه</span></div>
+    <div class="org-connector"></div>
+    <div class="org-teams">
+      <div class="org-team">
+        <div class="org-team-name">فريق المنتجات</div>
+        <div class="org-role"><div>باحث منتجات<span class="role-kpi">ترشيحات يومية بمصادرها</span></div><span class="tag live">شغال فعلا</span></div>
+        <div class="org-role"><div>محلل منافسين وأسعار<span class="role-kpi">تقرير منافسين أسبوعي</span></div><span class="tag planned">مخطط ليه</span></div>
+      </div>
+      <div class="org-team">
+        <div class="org-team-name">فريق المتجر والتسويق</div>
+        <div class="org-role"><div>مسؤول المتجر<span class="role-kpi">تحديث المنتجات والصفحات</span></div><span class="tag planned">مخطط ليه</span></div>
+        <div class="org-role"><div>مسؤول إعلانات<span class="role-kpi">تكلفة اكتساب العميل</span></div><span class="tag planned">مخطط ليه</span></div>
+      </div>
+      <div class="org-team">
+        <div class="org-team-name">فريق العمليات والعملاء</div>
+        <div class="org-role"><div>مسؤول طلبات وموردين<span class="role-kpi">نسبة التسليم في الوقت</span></div><span class="tag planned">مخطط ليه</span></div>
+        <div class="org-role"><div>مسؤول خدمة العملاء<span class="role-kpi">متوسط زمن الرد</span></div><span class="tag planned">مخطط ليه</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="caption">انت على القمة وكل قرار مهم بيوصلك. باحث المنتجات هو الوحيد اللي شغال فعلا دلوقتي؛ الباقي مخطط له وبيظهر هنا لحد ما يتبنى.</p>
+</section>
+
 <section class="group" id="team">
-  <h2>الموظفين دلوقتي، 7 أدوار</h2>
+  <h2>حالة الموظفين دلوقتي</h2>
   <div class="team">
     <div class="team-name">فريق المنتجات</div>
     <div class="member real">
