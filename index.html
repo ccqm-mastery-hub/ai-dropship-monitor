@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>موقع متابعة شركة الدروب شيبينج</title>
+<style>
+:root{
+  --ink:#1a1d21; --ink2:#5b6470; --hairline:#e3e6ea; --teal:#0f766e; --amber-bg:#fff7e6; --amber-line:#f0c36d;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f8;color:var(--ink);font-family:'Segoe UI',Tahoma,Arial,sans-serif;line-height:1.7}
+.page{max-width:720px;margin:0 auto;padding:24px 16px 64px;background:#fff;min-height:100vh}
+header h1{font-size:24px;margin:0 0 4px}
+.fact{color:var(--ink2);font-size:13px;margin:0 0 12px}
+.intro{margin:0 0 20px;color:var(--ink)}
+.hero{width:100%;border-radius:12px;display:block}
+.caption{color:var(--ink2);font-size:12px;margin:6px 0 20px}
+.callout{background:var(--amber-bg);border:1px solid var(--amber-line);border-radius:12px;padding:14px 16px;margin:0 0 28px}
+.callout strong{display:block;margin-bottom:4px}
+.group{margin:0 0 32px}
+.group>h2{font-size:18px;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--hairline)}
+.team{margin-bottom:16px}
+.team-name{font-weight:600;margin-bottom:8px}
+.member{border:1px solid var(--hairline);border-radius:12px;padding:12px;margin-bottom:8px}
+.member-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.member-name{font-weight:600}
+.status{border:1px solid var(--hairline);border-radius:999px;padding:2px 10px;font-size:12px;color:var(--ink2);white-space:nowrap}
+.status.active{border-color:var(--teal);color:var(--ink);font-weight:600}
+.member-task{margin-top:6px}
+.member-output{margin-top:4px;color:var(--ink2);font-size:12px}
+.decision{border:1px solid var(--hairline);border-radius:12px;padding:16px}
+.decision-title{font-weight:600}
+.decision-body{margin-top:6px;color:var(--ink2)}
+.decision-actions{display:flex;gap:8px;margin-top:12px}
+button{font-family:inherit;font-size:14px;border-radius:8px;padding:8px 20px;cursor:pointer;border:1px solid transparent}
+button.primary{background:var(--teal);color:#fff}
+button.secondary{background:#fff;border-color:var(--hairline);color:var(--ink)}
+button:disabled{opacity:.45;cursor:default}
+.decision-result{margin-top:12px;font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:12px 0 20px}
+@media(min-width:768px){.tiles{grid-template-columns:repeat(4,1fr)}}
+.tile{border:1px solid var(--hairline);border-radius:8px;padding:12px}
+.tile-num{display:block;font-weight:600;font-size:21px;line-height:28px}
+.tile-label{color:var(--ink2);font-size:12px}
+.chart{margin:0 0 8px}
+.chart-title{font-size:13px;color:var(--ink2);margin-bottom:10px}
+.bars{display:flex;align-items:flex-end;gap:16px;height:140px;border-bottom:1px solid var(--hairline);padding:0 4px}
+.bar{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:100%}
+.bar-fill{width:70%;background:var(--teal);border-radius:6px 6px 0 0}
+.bar-val{font-size:12px;font-weight:600}
+.bar-label{font-size:12px;color:var(--ink2)}
+ul{margin:0;padding-right:20px}
+li{margin-bottom:6px}
+footer{color:var(--ink2);font-size:13px;border-top:1px solid var(--hairline);padding-top:16px;margin-top:8px}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <h1>موقع متابعة شركة الدروب شيبينج</h1>
+  <p class="fact">نموذج أولي، 27 نوفمبر 2026</p>
+  <p class="intro">ده أول نسخة شغالة من موقع المتابعة: شكل الموظفين وحالاتهم وقراراتهم زي ما هتشوفها كل يوم. الموقع نفسه حقيقي وتقدر تجربه، بس البيانات والموظفين فيه توضيحيين، لأن الفريق الفعلي لسه ما اتبناش.</p>
+</header>
+
+<img class="hero" src="hero.png" alt="رسم توضيحي لروبوتات بتجهز طرود متجر إلكتروني">
+<p class="caption">رسم توضيحي للفكرة، مش صورة حقيقية.</p>
+
+<div class="callout">
+  <strong>إيه اللي حقيقي هنا</strong>
+  الموقع وتفاعله حقيقيين: دوس وجرب. الموظفين والمهام والأرقام والقرارات كلها بيانات توضيحية، ومفيش موظفين ذكاء اصطناعي شغالين فعليا لسه. لما نبني الفريق، نفس الموقع ده هيتوصل بشغلهم الحقيقي.
+</div>
+
+<section class="group" id="team">
+  <h2>الموظفين دلوقتي، 7 أدوار</h2>
+  <div id="teams"></div>
+  <p class="caption">حالات ومهام توضيحية لشكل الموقع فقط، مش شغل حقيقي.</p>
+</section>
+
+<section class="group">
+  <h2>قرارات مستنياك، 1 قرار</h2>
+  <div class="decision">
+    <div class="decision-title">حملة إعلانية لمنتج جديد</div>
+    <div class="decision-body">مسؤول الإعلانات مقترح حملة لمنتج جديد: ميزانية 50 درهم في اليوم لمدة أسبوع، المنتج حقق 4 مبيعات من غير إعلانات. ده قرار تجريبي ببيانات توضيحية عشان تجرب شكل الموافقات.</div>
+    <div class="decision-actions">
+      <button class="primary" id="approve">وافق</button>
+      <button class="secondary" id="reject">ارفض</button>
+    </div>
+    <div class="decision-result" id="result" hidden></div>
+  </div>
+</section>
+
+<section class="group">
+  <h2>نبضة المتجر</h2>
+  <p>الملخص اللي هتفتح عليه كل يوم. الأرقام توضيحية عشان تتخيل الشكل، وهتتستبدل ببيانات متجرك الحقيقية.</p>
+  <div class="tiles">
+    <div class="tile"><span class="tile-num">1,840 درهم</span><span class="tile-label">مبيعات اليوم</span></div>
+    <div class="tile"><span class="tile-num">23</span><span class="tile-label">طلبات اليوم</span></div>
+    <div class="tile"><span class="tile-num">80 درهم</span><span class="tile-label">متوسط قيمة الطلب</span></div>
+    <div class="tile"><span class="tile-num">32%</span><span class="tile-label">هامش الربح</span></div>
+  </div>
+  <div class="chart">
+    <div class="chart-title">طلبات كل أسبوع، أرقام توضيحية</div>
+    <div class="bars" id="bars"></div>
+  </div>
+  <p class="caption">أرقام توضيحية لشكل الشاشة فقط، مش بيانات حقيقية.</p>
+</section>
+
+<section class="group">
+  <h2>اللي فاضل عشان يبقى حقيقي</h2>
+  <ul>
+    <li>بناء الفريق الفعلي: وكيل ذكاء اصطناعي لكل دور من الأدوار السبعة.</li>
+    <li>ربط الموقع بشغلهم الحقيقي: الحالات والمهام والأرقام تتحدث لحظة بلحظة.</li>
+    <li>القرارات توصلك هنا وعلى واتساب وتيليجرام، وردك ينفذ فورا.</li>
+    <li>إصدار الرخصة بنشاط تجارة إلكترونية وبناء المتجر نفسه.</li>
+  </ul>
+</section>
+
+<footer>نموذج أولي عملته يوم الجمعة 27 نوفمبر 2026. كل بياناته توضيحية، ومفيش فريق أو متجر اتبنى لسه.</footer>
+</div>
+
+<script>
+const statusLabel={working:'شغال',waiting:'مستني قرارك',done:'خلص'};
+const teams=[
+ {name:'فريق المنتجات',members:[
+  {name:'باحث منتجات',status:'working',task:'بيحلل 12 منتج جديد من اتجاهات السوق.',output:'رشح 3 منتجات النهارده'},
+  {name:'محلل منافسين وأسعار',status:'working',task:'بيراجع أسعار وإعلانات 8 منافسين.',output:'تقرير المنافسين الأسبوعي اتبعت'}]},
+ {name:'فريق المتجر والتسويق',members:[
+  {name:'مسؤول المتجر',status:'done',task:'نزل 3 منتجات جديدة على المتجر النهارده.',output:'المتجر محدث'},
+  {name:'مسؤول إعلانات',status:'waiting',task:'حملة إعلانية لمنتج جديد محتاجة موافقة ميزانية.',output:'آخر حملة: تكلفة اكتساب 18 درهم للعميل'}]},
+ {name:'فريق العمليات والعملاء',members:[
+  {name:'مسؤول طلبات وموردين',status:'working',task:'بيتابع 14 طلب مع الموردين، اتنين منهم متأخرين.',output:'نسبة التسليم في الوقت: 93%'},
+  {name:'مسؤول خدمة العملاء',status:'working',task:'رد على 9 استفسارات النهارده، فاضل 2.',output:'متوسط زمن الرد: 4 دقايق'}]},
+ {name:'إدارة الفريق',members:[
+  {name:'منسق العمليات',status:'working',task:'بيراجع شغل الفريق قبل التسليم.',output:'86% من الشغل خلص من غير تدخلك'}]}
+];
+document.getElementById('teams').innerHTML=teams.map(t=>
+ `<div class="team"><div class="team-name">${t.name}</div>`+t.members.map(m=>
+  `<div class="member"><div class="member-top"><span class="member-name">${m.name}</span><span class="status${m.status==='working'||m.status==='done'?' active':''}">${statusLabel[m.status]}</span></div><div class="member-task">${m.task}</div><div class="member-output">آخر نتيجة: ${m.output}</div></div>`
+ ).join('')+'</div>').join('');
+
+const weeks=[{label:'أسبوع 1',value:6},{label:'أسبوع 2',value:9},{label:'أسبوع 3',value:8},{label:'أسبوع 4',value:12}];
+const max=Math.max(...weeks.map(w=>w.value));
+document.getElementById('bars').innerHTML=weeks.map(w=>
+ `<div class="bar"><span class="bar-val">${w.value}</span><div class="bar-fill" style="height:${Math.round(w.value/max*78)}%"></div><span class="bar-label">${w.label}</span></div>`).join('');
+
+const KEY='demo-decision.v1';
+let choice=null;
+try{choice=localStorage.getItem(KEY);}catch(e){}
+const approve=document.getElementById('approve'),reject=document.getElementById('reject'),result=document.getElementById('result');
+function render(){
+ if(choice){
+  approve.disabled=true;reject.disabled=true;result.hidden=false;
+  result.textContent=(choice==='approved'?'اخترت: موافق.':'اخترت: رافض.')+' في الموقع الحقيقي القرار كان هيوصل للفريق فورا. هنا الاختيار بيتسجل عندك بس، عشان تجرب الشكل.';
+ }
+}
+approve.onclick=()=>{choice='approved';try{localStorage.setItem(KEY,choice);}catch(e){}render();};
+reject.onclick=()=>{choice='rejected';try{localStorage.setItem(KEY,choice);}catch(e){}render();};
+render();
+</script>
+</body>
+</html>
