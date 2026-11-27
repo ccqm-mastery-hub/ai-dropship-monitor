@@ -6,7 +6,7 @@
 <title>موقع متابعة شركة الدروب شيبينج</title>
 <style>
 :root{
-  --ink:#1a1d21; --ink2:#5b6470; --hairline:#e3e6ea; --teal:#0f766e; --amber-bg:#fff7e6; --amber-line:#f0c36d;
+  --ink:#1a1d21; --ink2:#5b6470; --hairline:#e3e6ea; --teal:#0f766e; --amber-bg:#fff7e6; --amber-line:#f0c36d; --green-bg:#ecfdf5; --green-line:#6ee7b7;
 }
 *{box-sizing:border-box}
 body{margin:0;background:#f6f7f8;color:var(--ink);font-family:'Segoe UI',Tahoma,Arial,sans-serif;line-height:1.7}
@@ -18,15 +18,19 @@ header h1{font-size:24px;margin:0 0 4px}
 .caption{color:var(--ink2);font-size:12px;margin:6px 0 20px}
 .callout{background:var(--amber-bg);border:1px solid var(--amber-line);border-radius:12px;padding:14px 16px;margin:0 0 28px}
 .callout strong{display:block;margin-bottom:4px}
+.realcallout{background:var(--green-bg);border:1px solid var(--green-line);border-radius:12px;padding:14px 16px;margin:0 0 16px}
+.realcallout strong{display:block;margin-bottom:4px}
 .group{margin:0 0 32px}
 .group>h2{font-size:18px;margin:0 0 14px;padding-bottom:8px;border-bottom:1px solid var(--hairline)}
 .team{margin-bottom:16px}
 .team-name{font-weight:600;margin-bottom:8px}
 .member{border:1px solid var(--hairline);border-radius:12px;padding:12px;margin-bottom:8px}
-.member-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.member.real{border-color:var(--teal)}
+.member-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
 .member-name{font-weight:600}
 .status{border:1px solid var(--hairline);border-radius:999px;padding:2px 10px;font-size:12px;color:var(--ink2);white-space:nowrap}
 .status.active{border-color:var(--teal);color:var(--ink);font-weight:600}
+.status.real{background:var(--teal);border-color:var(--teal);color:#fff;font-weight:600}
 .member-task{margin-top:6px}
 .member-output{margin-top:4px;color:var(--ink2);font-size:12px}
 .decision{border:1px solid var(--hairline);border-radius:12px;padding:16px}
@@ -37,7 +41,20 @@ button{font-family:inherit;font-size:14px;border-radius:8px;padding:8px 20px;cur
 button.primary{background:var(--teal);color:#fff}
 button.secondary{background:#fff;border-color:var(--hairline);color:var(--ink)}
 button:disabled{opacity:.45;cursor:default}
-.decision-result{margin-top:12px;font-weight:600}
+.decision-result{margin-top:12px;font-weight:600;font-size:14px}
+.product{border:1px solid var(--hairline);border-radius:12px;padding:16px;margin-bottom:12px}
+.product-top{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;flex-wrap:wrap}
+.product-name{font-weight:600}
+.product-en{color:var(--ink2);font-size:12px}
+.product-pitch{margin-top:8px}
+.product-fit{margin-top:4px;color:var(--ink2);font-size:13px}
+.product-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:10px}
+.pnum{border:1px solid var(--hairline);border-radius:8px;padding:8px;text-align:center}
+.pnum b{display:block;font-size:16px}
+.pnum span{color:var(--ink2);font-size:11px}
+.product-meta{margin-top:8px;color:var(--ink2);font-size:12px}
+.product-actions{display:flex;gap:8px;margin-top:12px}
+.product-result{margin-top:10px;font-weight:600;font-size:14px}
 .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:12px 0 20px}
 @media(min-width:768px){.tiles{grid-template-columns:repeat(4,1fr)}}
 .tile{border:1px solid var(--hairline);border-radius:8px;padding:12px}
@@ -52,6 +69,7 @@ button:disabled{opacity:.45;cursor:default}
 .bar-label{font-size:12px;color:var(--ink2)}
 ul{margin:0;padding-right:20px}
 li{margin-bottom:6px}
+a{color:var(--teal)}
 footer{color:var(--ink2);font-size:13px;border-top:1px solid var(--hairline);padding-top:16px;margin-top:8px}
 </style>
 </head>
@@ -59,22 +77,47 @@ footer{color:var(--ink2);font-size:13px;border-top:1px solid var(--hairline);pad
 <div class="page">
 <header>
   <h1>موقع متابعة شركة الدروب شيبينج</h1>
-  <p class="fact">نموذج أولي، 27 نوفمبر 2026</p>
-  <p class="intro">ده أول نسخة شغالة من موقع المتابعة: شكل الموظفين وحالاتهم وقراراتهم زي ما هتشوفها كل يوم. الموقع نفسه حقيقي وتقدر تجربه، بس البيانات والموظفين فيه توضيحيين، لأن الفريق الفعلي لسه ما اتبناش.</p>
+  <p class="fact">نسخة 27 نوفمبر 2026، فيها أول موظف حقيقي شغال</p>
+  <p class="intro">ده موقع متابعة موظفي الذكاء الاصطناعي. أول موظف اشتغل فعلا هو <b>باحث المنتجات</b>: عمل أول بحث حقيقي ونتايجه تحت بمصادرها. باقي الموظفين والأرقام لسه توضيحية لحد ما نبنيهم.</p>
 </header>
 
 <img class="hero" src="hero.png" alt="رسم توضيحي لروبوتات بتجهز طرود متجر إلكتروني">
 <p class="caption">رسم توضيحي للفكرة، مش صورة حقيقية.</p>
 
-<div class="callout">
-  <strong>إيه اللي حقيقي هنا</strong>
-  الموقع وتفاعله حقيقيين: دوس وجرب. الموظفين والمهام والأرقام والقرارات كلها بيانات توضيحية، ومفيش موظفين ذكاء اصطناعي شغالين فعليا لسه. لما نبني الفريق، نفس الموقع ده هيتوصل بشغلهم الحقيقي.
+<div class="realcallout">
+  <strong>اللي بقى حقيقي دلوقتي</strong>
+  باحث المنتجات اشتغل فعلا: نتايج البحث تحت منتجات موجودة بأسعار ومصادر منشورة، مش أرقام متخيلة. بتقدر توافق أو ترفض كل منتج من هنا، وقرارك بيتحفظ عندك. عشان القرار ينفذ فعلا، رد علينا في تيليجرام بنفس اسم المنتج لحد ما نوصل الموقع بالفريق مباشرة.
 </div>
+
+<div class="callout">
+  <strong>واللي لسه توضيحي</strong>
+  باقي الموظفين الستة وحالاتهم وأرقام المتجر (المبيعات والطلبات والرسم البياني) بيانات توضيحية لشكل الموقع بس. مفيش متجر اتبنى ولا مبيعات حقيقية لسه.
+</div>
+
+<section class="group" id="research">
+  <h2>نتايج باحث المنتجات</h2>
+  <p id="run-line" class="caption">بيجيب النتايج...</p>
+  <div id="products"></div>
+  <p class="caption" id="research-source"></p>
+</section>
 
 <section class="group" id="team">
   <h2>الموظفين دلوقتي، 7 أدوار</h2>
+  <div class="team">
+    <div class="team-name">فريق المنتجات</div>
+    <div class="member real">
+      <div class="member-top"><span class="member-name">باحث منتجات</span><span class="status real">شغال فعلا</span></div>
+      <div class="member-task">عمل أول بحث حقيقي: 4 منتجات بمصادرها وأسعارها، في قسم "نتايج باحث المنتجات" فوق.</div>
+      <div class="member-output">آخر تشغيلة: 27 نوفمبر 2026</div>
+    </div>
+    <div class="member">
+      <div class="member-top"><span class="member-name">محلل منافسين وأسعار</span><span class="status">توضيحي</span></div>
+      <div class="member-task">بيراجع أسعار وإعلانات 8 منافسين.</div>
+      <div class="member-output">آخر نتيجة: تقرير المنافسين الأسبوعي اتبعت (توضيحي)</div>
+    </div>
+  </div>
   <div id="teams"></div>
-  <p class="caption">حالات ومهام توضيحية لشكل الموقع فقط، مش شغل حقيقي.</p>
+  <p class="caption">غير باحث المنتجات، كل الحالات والمهام توضيحية لشكل الموقع فقط، مش شغل حقيقي.</p>
 </section>
 
 <section class="group">
@@ -92,7 +135,7 @@ footer{color:var(--ink2);font-size:13px;border-top:1px solid var(--hairline);pad
 
 <section class="group">
   <h2>نبضة المتجر</h2>
-  <p>الملخص اللي هتفتح عليه كل يوم. الأرقام توضيحية عشان تتخيل الشكل، وهتتستبدل ببيانات متجرك الحقيقية.</p>
+  <p>الملخص اللي هتفتح عليه كل يوم لما المتجر يشتغل. الأرقام توضيحية عشان تتخيل الشكل، وهتتستبدل ببيانات متجرك الحقيقية.</p>
   <div class="tiles">
     <div class="tile"><span class="tile-num">1,840 درهم</span><span class="tile-label">مبيعات اليوم</span></div>
     <div class="tile"><span class="tile-num">23</span><span class="tile-label">طلبات اليوم</span></div>
@@ -109,34 +152,31 @@ footer{color:var(--ink2);font-size:13px;border-top:1px solid var(--hairline);pad
 <section class="group">
   <h2>اللي فاضل عشان يبقى حقيقي</h2>
   <ul>
-    <li>بناء الفريق الفعلي: وكيل ذكاء اصطناعي لكل دور من الأدوار السبعة.</li>
-    <li>ربط الموقع بشغلهم الحقيقي: الحالات والمهام والأرقام تتحدث لحظة بلحظة.</li>
-    <li>القرارات توصلك هنا وعلى واتساب وتيليجرام، وردك ينفذ فورا.</li>
+    <li>جدولة باحث المنتجات يشتغل كل يوم لوحده ويحدث النتايج هنا (التشغيلة الأولى اتعملت يدويا النهارده).</li>
+    <li>توصيل قراراتك على الموقع بالفريق مباشرة، من غير رد على تيليجرام.</li>
+    <li>بناء باقي الفريق: وكيل ذكاء اصطناعي لكل دور من الأدوار الستة الباقيين.</li>
     <li>إصدار الرخصة بنشاط تجارة إلكترونية وبناء المتجر نفسه.</li>
   </ul>
 </section>
 
-<footer>نموذج أولي عملته يوم الجمعة 27 نوفمبر 2026. كل بياناته توضيحية، ومفيش فريق أو متجر اتبنى لسه.</footer>
+<footer>آخر تحديث يوم الجمعة 27 نوفمبر 2026. باحث المنتجات ونتايجه حقيقيين بمصادرهم؛ كل ما عداه توضيحي، ومفيش متجر اتبنى لسه.</footer>
 </div>
 
 <script>
-const statusLabel={working:'شغال',waiting:'مستني قرارك',done:'خلص'};
+const statusLabel={working:'شغال',waiting:'مستني قرارك',done:'خلص',demo:'توضيحي'};
 const teams=[
- {name:'فريق المنتجات',members:[
-  {name:'باحث منتجات',status:'working',task:'بيحلل 12 منتج جديد من اتجاهات السوق.',output:'رشح 3 منتجات النهارده'},
-  {name:'محلل منافسين وأسعار',status:'working',task:'بيراجع أسعار وإعلانات 8 منافسين.',output:'تقرير المنافسين الأسبوعي اتبعت'}]},
  {name:'فريق المتجر والتسويق',members:[
-  {name:'مسؤول المتجر',status:'done',task:'نزل 3 منتجات جديدة على المتجر النهارده.',output:'المتجر محدث'},
-  {name:'مسؤول إعلانات',status:'waiting',task:'حملة إعلانية لمنتج جديد محتاجة موافقة ميزانية.',output:'آخر حملة: تكلفة اكتساب 18 درهم للعميل'}]},
+  {name:'مسؤول المتجر',status:'demo',task:'نزل 3 منتجات جديدة على المتجر النهارده.',output:'المتجر محدث (توضيحي)'},
+  {name:'مسؤول إعلانات',status:'demo',task:'حملة إعلانية لمنتج جديد محتاجة موافقة ميزانية.',output:'آخر حملة: تكلفة اكتساب 18 درهم للعميل (توضيحي)'}]},
  {name:'فريق العمليات والعملاء',members:[
-  {name:'مسؤول طلبات وموردين',status:'working',task:'بيتابع 14 طلب مع الموردين، اتنين منهم متأخرين.',output:'نسبة التسليم في الوقت: 93%'},
-  {name:'مسؤول خدمة العملاء',status:'working',task:'رد على 9 استفسارات النهارده، فاضل 2.',output:'متوسط زمن الرد: 4 دقايق'}]},
+  {name:'مسؤول طلبات وموردين',status:'demo',task:'بيتابع 14 طلب مع الموردين، اتنين منهم متأخرين.',output:'نسبة التسليم في الوقت: 93% (توضيحي)'},
+  {name:'مسؤول خدمة العملاء',status:'demo',task:'رد على 9 استفسارات النهارده، فاضل 2.',output:'متوسط زمن الرد: 4 دقايق (توضيحي)'}]},
  {name:'إدارة الفريق',members:[
-  {name:'منسق العمليات',status:'working',task:'بيراجع شغل الفريق قبل التسليم.',output:'86% من الشغل خلص من غير تدخلك'}]}
+  {name:'منسق العمليات',status:'demo',task:'بيراجع شغل الفريق قبل التسليم.',output:'86% من الشغل خلص من غير تدخلك (توضيحي)'}]}
 ];
 document.getElementById('teams').innerHTML=teams.map(t=>
  `<div class="team"><div class="team-name">${t.name}</div>`+t.members.map(m=>
-  `<div class="member"><div class="member-top"><span class="member-name">${m.name}</span><span class="status${m.status==='working'||m.status==='done'?' active':''}">${statusLabel[m.status]}</span></div><div class="member-task">${m.task}</div><div class="member-output">آخر نتيجة: ${m.output}</div></div>`
+  `<div class="member"><div class="member-top"><span class="member-name">${m.name}</span><span class="status">${statusLabel[m.status]}</span></div><div class="member-task">${m.task}</div><div class="member-output">آخر نتيجة: ${m.output}</div></div>`
  ).join('')+'</div>').join('');
 
 const weeks=[{label:'أسبوع 1',value:6},{label:'أسبوع 2',value:9},{label:'أسبوع 3',value:8},{label:'أسبوع 4',value:12}];
@@ -144,6 +184,7 @@ const max=Math.max(...weeks.map(w=>w.value));
 document.getElementById('bars').innerHTML=weeks.map(w=>
  `<div class="bar"><span class="bar-val">${w.value}</span><div class="bar-fill" style="height:${Math.round(w.value/max*78)}%"></div><span class="bar-label">${w.label}</span></div>`).join('');
 
+// Demo decision (illustrative)
 const KEY='demo-decision.v1';
 let choice=null;
 try{choice=localStorage.getItem(KEY);}catch(e){}
@@ -157,6 +198,47 @@ function render(){
 approve.onclick=()=>{choice='approved';try{localStorage.setItem(KEY,choice);}catch(e){}render();};
 reject.onclick=()=>{choice='rejected';try{localStorage.setItem(KEY,choice);}catch(e){}render();};
 render();
+
+// Real product research results
+function pkey(id){return 'product-decision.'+id;}
+function decide(id,val){
+ try{localStorage.setItem(pkey(id),val);}catch(e){}
+ const a=document.getElementById('a-'+id),r=document.getElementById('r-'+id),res=document.getElementById('res-'+id);
+ a.disabled=true;r.disabled=true;res.hidden=false;
+ res.textContent=(val==='approved'?'اخترت: موافق.':'اخترت: رافض.')+' قرارك اتحفظ عندك على الجهاز. عشان ينفذ فعلا، ابعتلنا على تيليجرام: '+(val==='approved'?'أوافق على ':'أرفض ')+'منتج '+document.getElementById('n-'+id).textContent;
+}
+fetch('data/products.json').then(r=>r.json()).then(data=>{
+ document.getElementById('run-line').textContent=data.run_label+'، بواسطة '+data.researcher+'. '+data.products.length+' منتجات مستنية قرارك:';
+ document.getElementById('research-source').innerHTML='المصدر: <a href="'+data.source_url+'" target="_blank" rel="noopener">'+data.source_name+'</a>. '+data.disclaimer;
+ const wrap=document.getElementById('products');
+ wrap.innerHTML=data.products.map(p=>{
+  let saved=null; try{saved=localStorage.getItem(pkey(p.id));}catch(e){}
+  return `<div class="product">
+   <div class="product-top"><div><div class="product-name" id="n-${p.id}">${p.name_ar}</div><div class="product-en">${p.name_en}</div></div><span class="status real">حقيقي</span></div>
+   <div class="product-pitch">${p.pitch_ar}</div>
+   <div class="product-fit">${p.fit_ar}</div>
+   <div class="product-nums">
+    <div class="pnum"><b>$${p.cost_usd}</b><span>تكلفة التوريد</span></div>
+    <div class="pnum"><b>$${p.price_usd}</b><span>سعر بيع مقترح</span></div>
+    <div class="pnum"><b>$${p.profit_usd}</b><span>هامش للقطعة</span></div>
+   </div>
+   <div class="product-meta">تشبع السوق: ${p.saturation}، حسب المصدر. ${p.why_ar}</div>
+   <div class="product-actions">
+    <button class="primary" id="a-${p.id}" onclick="decide('${p.id}','approved')">وافق</button>
+    <button class="secondary" id="r-${p.id}" onclick="decide('${p.id}','rejected')">ارفض</button>
+   </div>
+   <div class="product-result" id="res-${p.id}" hidden></div>
+  </div>`;
+ }).join('');
+ data.products.forEach(p=>{
+  let saved=null; try{saved=localStorage.getItem(pkey(p.id));}catch(e){}
+  if(saved){
+   const a=document.getElementById('a-'+p.id),r=document.getElementById('r-'+p.id),res=document.getElementById('res-'+p.id);
+   a.disabled=true;r.disabled=true;res.hidden=false;
+   res.textContent=(saved==='approved'?'اخترت: موافق.':'اخترت: رافض.')+' قرارك محفوظ عندك. عشان ينفذ فعلا، ابعتلنا على تيليجرام بنفس اسم المنتج.';
+  }
+ });
+}).catch(()=>{document.getElementById('run-line').textContent='معرفناش نجيب النتايج دلوقتي. جرب تحدث الصفحة.';});
 </script>
 </body>
 </html>
